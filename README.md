@@ -1,5 +1,10 @@
 # K5 · L3 · Track 1 · Day26 · AI Adoption & Change Management
 
+> **Bài nộp nhóm MissYou** · Đinh Hoàng Phong (2A202604090) · [TEAM.md](TEAM.md)
+>
+> - [Dashboard Hành Động v2](report/dashboard-v2.md): Claude Code trong bài lab K5, quyết định **Sửa**
+> - [Memo quyết định](report/decision-memo.md)
+
 **Bài nhóm · 120 phút · mỗi nhóm nộp đúng một repo chung.** Nhóm trưởng fork repo đề bài và nộp link fork của nhóm. Thành viên không tạo repo nộp riêng. Tệp [TEAM.md](TEAM.md) ở thư mục gốc là bắt buộc và phải có đầy đủ danh sách thành viên.
 
 ## Bài tập
