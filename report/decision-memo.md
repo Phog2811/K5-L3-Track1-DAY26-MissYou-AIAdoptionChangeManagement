@@ -19,11 +19,11 @@ Hai framework đã dùng, mỗi cái đổi một chỗ trong thiết kế:
 - **A1:** cổng **G1 Rubric-gate**. Học viên tự tick từng tiêu chí rubric kèm vị trí bằng chứng trước commit `final:`. AI chỉ được điền cột gợi ý riêng. Hoàn thành khi mỗi bài có bảng G1 có ghi giờ, đặt trước commit `final:`.
 - **A2:** **bảng phân vai 5 phút** ở đầu W1 và luật "không giả lập vai người". Thiếu bạn thì đổi ca với học viên lẻ nhóm khác hoặc hỏi TA (bàn giao H3). Nếu không có ai, ghi "chưa soát chéo người".
 
-Bài Day26 này áp dụng luôn can thiệp: có bảng G1 ở mục 9 của dashboard, và không dùng AI đóng vai người phản biện.
+Bài Day26 đã thử áp dụng: có bảng G1 ở mục 9 của dashboard, và không dùng AI đóng vai người phản biện. Nhưng học viên giao luôn cho Claude Code việc tick G1, rà bằng chứng và commit. Claude Code rà và ghi dưới nhãn AI, không ghi vào cột người. Vì vậy M3 của Day26 là 1/3 và M1 vẫn Chưa đo. A2 lặp lại ngay trong bài này, và đây là thêm một lý do để kết luận Sửa thay vì Tiếp tục.
 
 **4 · Quyết định và căn cứ.**
 - M2 = 7/12, vượt ngưỡng 30%.
-- M3 = 0/5 (đo trên 1 bài), dưới ngưỡng 90%.
+- M3 = 0/5 (Day21) và 1/3 (Day26), dưới ngưỡng 90%.
 
 Cả hai cùng kích hoạt luật **Sửa**. Không chọn **Dừng**: chưa có sự cố S1, Claude Code nằm đúng chỗ làm việc, và đã có bài kiểm soát tốt (Day21 `…04090…` tự phát hiện lỗi đo bằng assert; Day22 học viên tự mở nguồn gốc). Không chọn **Tiếp tục**: M1, M4 và M6 chưa đo, kỳ đo chưa đủ 5 bài theo quy trình mới. M5 cao không được dùng làm căn cứ mở rộng. Quyết định sẽ đổi trong kỳ đo đầu (đến 13/01/2027) theo hai hướng:
 - Sang **Dừng** giao AI ở bước liên quan, nếu có sự cố S1 hoặc M4 ≤ 2/4 ở 2 bài liền.
@@ -33,7 +33,7 @@ Cả hai cùng kích hoạt luật **Sửa**. Không chọn **Dừng**: chưa c�
 
 | Việc | Người làm | Hạn | Kiểm lại bằng |
 |---|---|---|---|
-| Tick cột học viên trong bảng G1 Day26 và ghi giờ, để có lần đo M1 và M6 đầu tiên | Đinh Hoàng Phong | 13/12/2026, 23:00 (trước hạn nộp) | Số ô "Đủ"/13 trong mục 9 của dashboard; commit trên fork |
+| Tự tick cột học viên trong bảng G1 Day26 (mục 9) và ghi giờ bắt đầu/kết thúc, để có lần đo M1 và M6 đầu tiên. Sửa sau hạn thì ghi tệp và thời điểm theo `RULES.md`. | Đinh Hoàng Phong | 20/12/2026 | Số ô "Đủ"/13 ở cột người; commit trên fork |
 | Nhờ một người thật (học viên lẻ nhóm khác hoặc TA) chọn ngẫu nhiên 1 dòng A# và hỏi 4 câu phản biện | Đinh Hoàng Phong; người hỏi | 20/12/2026 | Ghi kết quả M4 (x/4) vào bảng này |
 | Dùng bảng phân vai và G1 cho 3 bài nộp kế tiếp | Đinh Hoàng Phong | 13/01/2027 (mốc 30 ngày) | M1, M3, M6 có số đo thật trên ≥ 3 bài |
 | Đo lại M2 và M3 trên ≥ 5 bài, áp luật quyết định | Đinh Hoàng Phong | 12/02/2027 (mốc 60 ngày) | Lệnh `git log` trong Khối B và bảng phân vai |
@@ -46,4 +46,4 @@ Cả hai cùng kích hoạt luật **Sửa**. Không chọn **Dừng**: chưa c�
 - **Đã dùng vào việc gì:** Claude Code (Opus 5.5) đọc đề, chạy lệnh `git log` và `grep` để đếm commit và trích AI log, phân loại 12 bài theo commit, rồi viết nháp dashboard và memo.
 - **Học viên đã làm gì:** chọn tình huống (phương án dùng chính git log của mình), xác nhận MSSV, tên nhóm và quyền fork.
 - **Cách kiểm lại:** mọi số đều chạy lại được bằng lệnh ghi ở Khối B. Bảng E2 có hash để đối chiếu từng ca. Lỗi đếm ban đầu (trailer nhiều dòng làm sai số commit) đã được phát hiện và chạy lại bằng định dạng một dòng.
-- **Phần còn chưa kiểm:** phân loại "Có/Không/Không rõ" ở E2 do Claude Code làm từ message và diff. Học viên cần rà lại 12 dòng theo hash trước khi coi M2 là chốt. Cột học viên trong bảng G1 phải do chính học viên điền, AI không điền.
+- **Phần còn chưa kiểm:** phân loại "Có/Không/Không rõ" ở E2 do Claude Code làm từ message và diff. Theo yêu cầu học viên, Claude Code đã rà lần 2 bằng diff ngày 13/12/2026: 1 ca chuyển sang "Không rõ", M2 không đổi. Lần rà theo rubric cũng do Claude Code làm và phát hiện M5 thiếu target, đã sửa. Học viên chưa rà và chưa tick cột người trong G1. Cột học viên trong bảng G1 phải do chính học viên điền, AI không điền.
