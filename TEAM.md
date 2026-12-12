@@ -15,6 +15,6 @@ Nhóm có một thành viên vì học viên bị lẻ khi chia nhóm. Một ng�
 
 ### DinhHoangPhong-2A202604090
 
-- **Công việc đã làm:** chọn tình huống thật (Claude Code trong chính các bài lab K5 của mình) và cho phép dùng git log, AI log của các repo lab trên máy. Chốt tên nhóm, fork repo. Giao Claude Code đếm commit, trích AI log, viết nháp, rà theo rubric và commit, có khai báo ở cuối memo. Cột học viên trong bảng G1 (mục 9 dashboard) chưa tick, hạn 20/12/2026.
+- **Công việc đã làm:** chọn tình huống thật (Claude Code trong chính các bài lab K5 của mình) và cho phép dùng git log, AI log của các repo lab trên máy. Chốt tên nhóm, fork repo. Giao Claude Code đếm commit, trích AI log, viết nháp, rà theo rubric và commit, có khai báo ở cuối memo. Ủy quyền Claude Code tick bảng G1 (mục 9 dashboard), có ghi nhãn, nên không tính vào M1.
 - **Minh chứng:** [report/dashboard-v2.md](report/dashboard-v2.md), [report/decision-memo.md](report/decision-memo.md), lịch sử commit của fork.
 - **Điều đã học:** "có dùng" khác "adoption". 69/70 commit có Claude nhưng 7/12 bài vẫn phải sửa sau khi chốt, và các bước của người bị AI làm thay. Cần chốt trước bước nào là Just Me, và đặt cổng kiểm của người trước lúc chốt thay vì kiểm sau khi nộp.

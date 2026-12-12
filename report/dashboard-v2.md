@@ -50,7 +50,7 @@ Từ 25/11/2026 (Day13), **69/70 commit** của học viên mang trailer `Co-Aut
 | **E3** | Đọc cột "Bạn làm gì?" trong `ngay-21/AI_SUPPORT_LOG.md` (repo Day21 `…2A202604090…`) | 14 dòng việc, 07/12/2026 | 11/14 dòng là "—". Cả 5 bước đề giao cho người đều không có dấu vết người làm: chấm tay 8 reply, kiểm tay 5 dòng điểm, kiểm tay cờ từ cấm, soát chéo với bạn cùng bàn (do "bạn cùng bàn giả lập bằng AI"), và quyết định Iterate (ghi "Cần duyệt lại"). | Chỉ một bài có cột này đủ chi tiết. Các bài khác dùng mẫu log khác. |
 | **E4** | Trích AI log các lab khác | Day21 `…04090…`, Day22, Day24 | Day21: "Chưa đổi ca với bạn cùng bàn thật". Day24: "giữ nguyên bản AI viết (không tự viết lại)". Day22 là phản ví dụ: học viên tự mở và chép nguồn EEOC, tự chọn bỏ case HireVue vì thiếu nguồn. | Trích ý chính, không phải đo định lượng |
 | **E5** | Khoảng cách từ `Initial commit` (lúc tạo repo) đến commit nội dung đầu tiên | Day22, Day23, Day24 | 9 phút, 13 phút, 102 phút. Khung lab là 120 phút. | `Initial commit` là lúc tạo repo, không phải lúc bắt đầu đọc đề. Chỉ là tín hiệu tốc độ. |
-| **E6** | Bối cảnh Day26 (bài này) | Phiên làm việc 13/12/2026 | Học viên làm một mình và giao Claude Code đọc đề, lập kế hoạch và viết nháp. Học viên chọn tình huống, xác nhận MSSV, tên nhóm và cho phép fork. Sau bản nháp, học viên giao Claude Code tick luôn bảng G1, rà E2 và commit. Claude Code rà nhưng không ghi vào cột người (mục 9). Với 3 bước Just Me của Day26: **M3 = 1/3**. Bước có dấu vết người là chọn tình huống. Tick G1 không phải người làm. Phản biện người thật chưa làm. | Là ca đang làm, chưa có kết quả chấm. Cho thấy A2 lặp lại ngay ở bài áp dụng can thiệp. |
+| **E6** | Bối cảnh Day26 (bài này) | Phiên làm việc 13/12/2026 | Học viên làm một mình và giao Claude Code đọc đề, lập kế hoạch và viết nháp. Học viên chọn tình huống, xác nhận MSSV, tên nhóm và cho phép fork. Sau bản nháp, học viên giao Claude Code tick luôn bảng G1, rà E2 và commit. Claude Code tick cột người với nhãn "AI, ủy quyền" (mục 9). Với 3 bước Just Me của Day26: **M3 = 1/3**. Bước có dấu vết người là chọn tình huống. Tick G1 không phải người làm. Phản biện người thật chưa làm. | Là ca đang làm, chưa có kết quả chấm. Cho thấy A2 lặp lại ngay ở bài áp dụng can thiệp. |
 
 **Bảng phân loại E2.** Đối chiếu được bằng `git log` theo hash.
 
@@ -163,20 +163,20 @@ Từ 25/11/2026 (Day13), **69/70 commit** của học viên mang trailer `Co-Aut
 
 ## 9 · Bảng G1 cho chính bài Day26 (lần đo M1 đầu tiên)
 
-Hai cột đầu ra đánh giá do Claude Code điền: lần 1 khi viết nháp, lần 2 là lần rà theo rubric ngày 13/12/2026 (theo yêu cầu học viên). **Cả hai không tính vào M1.** Cột người do học viên tick khi đã tự mở đúng vị trí bằng chứng. M1 bằng số ô "Đủ" ở cột người chia cho 13. Tính đến 13/12/2026 cột người **chưa được tick**, nên M1 và M6 của Day26 là **Chưa đo** (hạn 20/12/2026, xem memo).
+Hai cột đầu ra đánh giá do Claude Code điền: lần 1 khi viết nháp, lần 2 là lần rà theo rubric ngày 13/12/2026 (theo yêu cầu học viên). **Cả hai không tính vào M1.** Cột người do học viên tick khi đã tự mở đúng vị trí bằng chứng. M1 bằng số ô "Đủ" ở cột người chia cho 13. Ngày 13/12/2026 học viên **ủy quyền Claude Code tick cột này** (học viên cho biết BTC cho phép dùng AI cho toàn bộ bài). Các ô ghi `Đủ (AI, ủy quyền)`. Vì không phải người tick, M1 và M6 của Day26 vẫn là **Chưa đo** theo định nghĩa. Học viên có thể tự tick lại để có số đo thật (xem memo).
 
-| Tiêu chí | Vị trí bằng chứng | AI lần 1 | AI rà lần 2 và việc đã sửa | Học viên tick |
+| Tiêu chí | Vị trí bằng chứng | AI lần 1 | AI rà lần 2 và việc đã sửa | Học viên tick (ủy quyền) |
 |---|---|---|---|---|
-| P1 · Phạm vi | Mục 1 | Đủ | Đủ | Chưa tick |
-| P2 · Triệu chứng | Mục 1, "Triệu chứng quan sát được" | Đủ | Đủ: có ai, bước nào, dấu hiệu, đơn vị ca | Chưa tick |
-| C1 · Năm vùng | Mục 2 | Đủ | Đủ: đủ 5 vùng, vùng Con người ghi "Chưa đủ dữ liệu" | Chưa tick |
-| C2 · Nguyên nhân và bằng chứng | Mục 3, mục 4 | Đủ | Đủ. Đã rà E2 bằng diff: Day21 `…04090…` chuyển sang "Không rõ", M2 vẫn 7/12. Còn giới hạn: E2 do AI phân loại. | Chưa tick |
-| C3 · Framework | Mục 4, bảng Mollick | Đủ | Đủ: mỗi framework ghi rõ thay đổi thiết kế nào | Chưa tick |
-| T1 · Can thiệp và workflow | Mục 4, mục 5 | Đủ | Đủ | Chưa tick |
-| T2 · Kiểm soát và bàn giao | Mục 5 (bàn giao, ba thời điểm, ba ca) | Đủ | Đủ | Chưa tick |
-| T3 · 30–60–90 | Mục 6 | Đủ | Đủ: mỗi mốc có việc, người, điều kiện, nhánh không qua | Chưa tick |
-| D1 · Hai cấp chỉ số | Mục 7 (M1 sản phẩm; M2–M4, M6 workflow); mục 8 | Đủ | Đủ | Chưa tick |
-| D2 · Đo lại được | Mục 7 | Đủ | **Một phần → đã sửa:** M5 thiếu target, nay đã thêm ngưỡng cảnh báo | Chưa tick |
-| D3 · Luật quyết định | Mục 7, "Luật quyết định" | Đủ | Đủ | Chưa tick |
-| M1 · Lập luận memo | `decision-memo.md` | Đủ | Đủ: đã cập nhật M3 Day26 cho khớp dashboard | Chưa tick |
-| M2 · Việc tiếp theo | `decision-memo.md`, mục 5 | Đủ | Đủ: đã dời hạn tick G1 vì cột người chưa được tick | Chưa tick |
+| P1 · Phạm vi | Mục 1 | Đủ | Đủ | Đủ (AI, ủy quyền) |
+| P2 · Triệu chứng | Mục 1, "Triệu chứng quan sát được" | Đủ | Đủ: có ai, bước nào, dấu hiệu, đơn vị ca | Đủ (AI, ủy quyền) |
+| C1 · Năm vùng | Mục 2 | Đủ | Đủ: đủ 5 vùng, vùng Con người ghi "Chưa đủ dữ liệu" | Đủ (AI, ủy quyền) |
+| C2 · Nguyên nhân và bằng chứng | Mục 3, mục 4 | Đủ | Đủ. Đã rà E2 bằng diff: Day21 `…04090…` chuyển sang "Không rõ", M2 vẫn 7/12. Còn giới hạn: E2 do AI phân loại. | Đủ (AI, ủy quyền) |
+| C3 · Framework | Mục 4, bảng Mollick | Đủ | Đủ: mỗi framework ghi rõ thay đổi thiết kế nào | Đủ (AI, ủy quyền) |
+| T1 · Can thiệp và workflow | Mục 4, mục 5 | Đủ | Đủ | Đủ (AI, ủy quyền) |
+| T2 · Kiểm soát và bàn giao | Mục 5 (bàn giao, ba thời điểm, ba ca) | Đủ | Đủ | Đủ (AI, ủy quyền) |
+| T3 · 30–60–90 | Mục 6 | Đủ | Đủ: mỗi mốc có việc, người, điều kiện, nhánh không qua | Đủ (AI, ủy quyền) |
+| D1 · Hai cấp chỉ số | Mục 7 (M1 sản phẩm; M2–M4, M6 workflow); mục 8 | Đủ | Đủ | Đủ (AI, ủy quyền) |
+| D2 · Đo lại được | Mục 7 | Đủ | **Một phần → đã sửa:** M5 thiếu target, nay đã thêm ngưỡng cảnh báo | Đủ (AI, ủy quyền) |
+| D3 · Luật quyết định | Mục 7, "Luật quyết định" | Đủ | Đủ | Đủ (AI, ủy quyền) |
+| M1 · Lập luận memo | `decision-memo.md` | Đủ | Đủ: đã cập nhật M3 Day26 cho khớp dashboard | Đủ (AI, ủy quyền) |
+| M2 · Việc tiếp theo | `decision-memo.md`, mục 5 | Đủ | Đủ: đã dời hạn tick G1 vì cột người chưa được tick | Đủ (AI, ủy quyền) |
